@@ -1,41 +1,51 @@
-# Hi, I'm Noya Mashiah 👋
+Hi, welcome to my page! 👋
+<br>
+I'm Noya Mashiah, a third-year Computer Science student at 
+Hadassah Academic College.
 
-🧠 **Computer Science Student at [Your College/University]** 🌱 Passionate about [Your passions, e.g., Software Engineering, Web Development, AI]
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[Your-Profile]/) 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:[your-email@example.com])
+Passionate about software engineering, machine learning, and 
+data analytics. I enjoy tackling complex problems, building 
+efficient backend systems, and exploring AI and NLP. 
+Fun fact: I'm also a Sound Engineer and currently learning Japanese! 🇯🇵🎧
 
 ---
 
-## 💻 Tech Stack:
+### 🌐 Socials:
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mashiah.noya@gmail.com)
+
+### 💻 Tech Stack:
+
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools & Technologies
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
-## 🛠️ Experience
+### 🧠 Technical Focus & Academic Highlights
 
-* **[Your Role / Title]** | *[Company/Organization]*
-  * [Brief description of what you did, e.g., Developed X using Y, resulting in Z]
-* **[Another Role / IDF Experience]** | *[Company/Organization]*
-  * [Brief description of leadership, technical skills, or achievements]
+- **Concepts:** OOP, Machine Learning, NLP, Big Data, Data Structures.
+- **Projects:** - Developed a full-scale C++ 'Jetpack Joyride' clone utilizing OOP 
+    principles and Design Patterns.
+  - Engineered a Big Data pipeline (DuckDB) & interactive dashboard.
+  - Built ML classification models for DNS anomaly detection & NLP text analysis.
 
----
+### 🛠️ Experience
 
-## 🧠 Concepts
-**OOP** • **Data Structures** • **Design Patterns** • **Algorithms**
+- **Sound Engineer (KAN Reshet Bet):** Operating live audio systems, 
+  troubleshooting under tight deadlines, and maintaining high reliability.
+- **Sound Technician (IDF - Galei Tzahal):** Recorded and edited audio, 
+  supporting live broadcast operations with strong technical accuracy.
 
----
+### 📅 Availability
 
-## 📅 Availability
-Open to student or part-time roles. References available upon request.
+Open to student or part-time Junior Software Developer roles. 
+References available upon request.
