@@ -34,7 +34,8 @@ Fun fact: I'm also a Sound Engineer and currently learning Japanese! 🇯🇵�
 ## 🧠 Technical Focus & Academic Highlights
 
 * **Concepts:** OOP, Machine Learning, NLP, Big Data, Data Structures.
-* **Projects:** * Developed a full-scale C++ 'Jetpack Joyride' clone utilizing OOP 
+* **Projects:**
+    * Developed a full-scale C++ 'Jetpack Joyride' clone utilizing OOP 
         principles and Design Patterns.
     * Engineered a Big Data pipeline (DuckDB) & interactive dashboard.
     * Built ML classification models for DNS anomaly detection & NLP.
